@@ -1,19 +1,19 @@
 # Airplane Simulation
-Simple aero model of the Navion airplane solved with homebrew six degree of freedom (6-DOF) solver.
-Complete Python code of the aerodynamic model, 6DOF solver, math library and 2D/3D visualisation.
-Minor dependancy on Pygame or ptgame-ce.
+Simple aerodynamic model of the Navion airplane that is solved with homebrew six degree of freedom (6-DOF) solver.\
+Complete Python code of the aerodynamic model, 6DOF-solver, math-library and 2D/3D visualisation.
+Minor dependancy on pygame or pygame-ce.
 
 ## Theory of operation
 In the future.
 
 ## Why?
-1. To be an interactive tool for learning and experimenting.
-2. To interact with a closed-loop controller during development (Software In The Loop). This eliminates the needs for any hardware during early stages of controller develop.
-3. Complete and exposed code that the user can learn and modify. 
+1. An interactive too for learning and experimenting.
+2. Software In The Loop (SIL) simulation to interact with a closed-loop controller during development. This eliminates the needs for any hardware during early stages of controller develop.
+3. Complete and exposed code that the user can learn from and modify. 
 
 ## What does it simulate / demonstrate
 - Linear aerodinamics with secondary effects.
-- Movement in 3D space.
+- Position and attitude movements in 3D space.
 - Collision detection with ground.
 - 3D wireframe graphics with five views (chase, pilot, follow, above and static).
 - Animation of gears, engine plume and weight on wheels.
@@ -29,6 +29,7 @@ In the future.
 - Demonstrate closed-loop controlers.
 - Add gyroscopic effects.
 - Add support for real time telemetry over UDP.
+- Maybe add support for pyopengl.
 
 ## Running instructions
 Install Python from `http://python.org/`. Tested with versions 3.10 to 3.14.
@@ -41,7 +42,7 @@ Install Python from `http://python.org/`. Tested with versions 3.10 to 3.14.
 - run `python Simulation.py`
 
 Interactive operation is supported using the mouse and keyboard.
-Press 'Q' and 'A' to increase and decrease throttle
-Press 'G' and 'B' to retract and extend landing gears
-Press 'Z' and 'C' to trim rudder, 'X' to zero
+Press 'Q' and 'A' to increase and decrease throttle\
+Press 'G' and 'B' to retract and extend landing gears\
+Press 'Z' and 'C' to trim rudder, 'X' to zero\
 Press '1' to '5' to select point of view
