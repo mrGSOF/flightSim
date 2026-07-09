@@ -14,6 +14,8 @@ In the future.
 ## What does it simulate / demonstrate
 - Linear aerodinamics with secondary effects.
 - Position and attitude movements in 3D space.
+- Air density in standard atmosphase between altitudes of 0 to 25Km.
+- Linear degradation of propulsion thrust as function of air density. 
 - Collision detection with ground.
 - 3D wireframe graphics with five views (chase, pilot, follow, above and static).
 - Animation of gears, engine plume and weight on wheels.
