@@ -76,7 +76,7 @@ class CockpitView():
            pos=world_pos,
            size=world_size,
            frame=imageLoad('%s/skin/Frame_Rect900x300.png'%folder),
-           folder=os.path.join(folder,"display/")
+           folder=os.path.join(folder,"display")
            )
 
         self.airSpd  = AS.AirSpeedMeter( self.screen, pos=as_pos, size=as_size)

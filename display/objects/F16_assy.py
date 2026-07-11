@@ -28,10 +28,10 @@ GRAY   = (50,50,50)
 
 class F16(Assembly):
     """Constructs the gauges screen"""
-    def __init__(self, folder='./'):
+    def __init__(self, folder='.'):
         self.time = 0.0
         axis  = Object(
-           filename="%s/objects/axis.json"%folder, color=GREEN)\
+           filename="%s/objects/Axis.json"%folder, color=GREEN)\
            .scale(50.0)\
            .translate(0, 0, 150)\
            .setOrigin()
