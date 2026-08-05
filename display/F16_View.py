@@ -67,10 +67,25 @@ class F16_View():
         sun.translate(0, 3000, 0)  #< More up (Y) and forward (Z) to the center of the net 
         sun.setOrigin()
 
+        pyramid1 = Object(obj=Objects.pyramid(X=1, Y=1, Z=1, color=(20,20,20)), name="PYRAMID1")
+        pyramid1.setCenter(scale=500, rotate=(0,0,0))
+        pyramid1.translate(0*2000, 0, -2000) 
+        pyramid1.setOrigin()
+
+        pyramid2 = Object(obj=Objects.pyramid(X=1, Y=1.5, Z=1, color=(40,40,40)), name="PYRAMID2")
+        pyramid2.setCenter(scale=500, rotate=(0,0,0))
+        pyramid2.translate(2000, 0, -500) 
+        pyramid2.setOrigin()
+
+        horizon = Object(obj=Objects.mountainsHorizon(r=3000, Y=2000, color=(0,0,0)), name="HORIZON")
+
         self.world = Assembly(
             objects=(Assembly(objects=(net, axis), name="Ground").translate(0, 0, 0).setOrigin(),
                      Assembly(objects=[self.plane], name="Plane").translate(0,35,0).setOrigin(),
-                     sun),
+                     sun,
+                     pyramid1,
+                     pyramid2,
+                     horizon),
             name="World")    
         self.world.rotate(0, 0, 0).translate(0,0,0).setOrigin()
 
